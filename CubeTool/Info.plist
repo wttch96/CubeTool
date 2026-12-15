@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSCameraUsageDescription</key>
+	<string>扫描魔方六个面的颜色。图像只在这台设备上处理，不会保存或上传。</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 </dict>

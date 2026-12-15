@@ -8,6 +8,8 @@
 import Foundation
 import RealityKit
 
+
+
 /// 旋转操作定义
 struct Operator {
     let predicate: (Entity, Float) -> Bool
@@ -101,40 +103,50 @@ struct Operator {
         .E: .E,
         .E_prime: .E.reversed(),
         .S: .S,
+        .S_prime: .S.reversed(),
     ]
     
     /// 返回一个相反方向的操作
     func reversed() -> Self {
-        return Operator(predicate: predicate, axis: axis, clockwise: !clockwise)
+        return Operator(predicate: self.predicate, axis: self.axis, clockwise: !self.clockwise)
     }
 }
 
-class CubeRotateSystem: BaseSystem {
+class CubeRotateSystem: System {
     private static let query = EntityQuery(where: .has(PieceComponent.self))
     private static let cubeOperatoring = EntityQuery(where: .has(CubeRotateComponent.self))
-    private var controll: AnimationPlaybackController? = nil
+    
+    
+    var operationQueue: [CubeMove] = CubeParser.parseMoves(from: "(RU'R'U)y'(R'U2RU'2)(R'UR)")
+    
+    var scene: Scene
+    
+    static var dependencies: [SystemDependency] = [.before(CubeSetupSystem.self)]
+    
+    required init(scene: Scene) {
+        self.scene = scene
+    }
     
     /// 执行一个旋转操作
-    private func performOpeartor(_ move: CubeMove, duration: TimeInterval? = nil, moveEnd: (() -> Void)? = nil) {
+    private func performOpeartor(_ move: CubeMove, duration: TimeInterval?=nil, moveEnd: (() -> Void)?=nil) {
         print("开始执行操作:\(move)")
         let pieces = scene.performQuery(Self.query)
         let rotateEntity = Entity()
         let size: Float = 1
-        let op = Operator.moveMap[move]!
+        guard let op = Operator.moveMap[move] else { moveEnd?(); return }
         pieces.filter { op.predicate($0, size) }
             .forEach { piece in
                 piece.removeFromParent()
                 rotateEntity.addChild(piece)
             }
-        cubeRoot?.addChild(rotateEntity)
+        scene.findEntity(named: "CubeRoot")?.addChild(rotateEntity)
         // 逆时针?
         let angle: Float = (op.clockwise ? 1 : -1) * .pi / 2
         let rotation = rotateEntity.transform.rotation * simd_quatf(angle: angle, axis: op.axis)
         var transform = rotateEntity.transform
         transform.rotation = rotation
         if let duration = duration {
-            controll = rotateEntity.move(to: transform, relativeTo: rotateEntity.parent, duration: duration, timingFunction: .easeInOut)
-            
+            rotateEntity.move(to: transform, relativeTo: rotateEntity.parent, duration: duration, timingFunction: .easeInOut)
             DispatchQueue.main.asyncAfter(deadline: .now() + duration + 0.05) {
                 self.resetPieceRelation()
                 moveEnd?()
@@ -142,64 +154,60 @@ class CubeRotateSystem: BaseSystem {
             }
         } else {
             rotateEntity.move(to: transform, relativeTo: rotateEntity.parent)
-            resetPieceRelation()
+            self.resetPieceRelation()
             print("操作\(move)结束")
         }
     }
     
-    /// 重置魔方块的父子关系
     private func resetPieceRelation() {
-        for entity in scene.performQuery(Self.query) {
+        scene.performQuery(Self.query).forEach { entity in
             entity.removeFromParent(preservingWorldTransform: true)
             
             scene.findEntity(named: "CubeRoot")?.addChild(entity)
         }
     }
     
-    /// 重放一系列操作
-    func replay(operators: [CubeMove]) {
-        for op in operators {
+    
+    func replay(operators: String) {
+        let cubeMoves = CubeParser.parseMoves(from: operators)
+        for op in cubeMoves {
             performOpeartor(op)
             
             resetPieceRelation()
         }
     }
     
-    override func update(context: SceneUpdateContext) {
+    func update(context: SceneUpdateContext) {
         // 重放和旋转
-        guard let cubeRoot = cubeRoot else { return }
-        guard var rotateComponent = cubeRoot.components[CubeRotateComponent.self] else { return }
-        
-        if rotateComponent.immediate {
+        let cubeRoot = context.scene.findEntity(named: "CubeRoot")
+        if let cubeRoot = cubeRoot,
+            let replayComponent = cubeRoot.components[CubeReplayComponent.self],
+           let formula = replayComponent.formula,
+              replayComponent.inited
+        {
             // 开始重放
-            replay(operators: rotateComponent.operators)
-            cubeRoot.components[CubeRotateComponent.self] = CubeRotateComponent()
+            replay(operators: formula)
+            cubeRoot.components[CubeReplayComponent.self] = CubeReplayComponent(formula: nil)
             print("已恢复状态")
             return
         }
         
-        guard !rotateComponent.operators.isEmpty else {
-            return
-        }
-        guard !rotateComponent.isOperating else {
+        guard !operationQueue.isEmpty else {
             return
         }
         
+        let cube = context.scene.performQuery(Self.cubeOperatoring).first(where: { _ in true })
+
+        guard let cube = cube,
+              let rotateComponent = cube.components[CubeRotateComponent.self],
+              !rotateComponent.isOperating
+        else {
+            return
+        }
         
-        rotateComponent.isOperating = true
-        var operators = rotateComponent.operators
-        let nextOp = operators.removeFirst()
-        rotateComponent.operators = operators
-        
-        performOpeartor(nextOp, duration: 0.5, moveEnd: {
-            // 重置 bug
-            guard var rotateComponent = cubeRoot.components[CubeRotateComponent.self] else
-            {
-                return
-            }
-            rotateComponent.isOperating = false
-            cubeRoot.components[CubeRotateComponent.self] = rotateComponent
+        cube.components[CubeRotateComponent.self] = CubeRotateComponent(isOperating: true)
+        performOpeartor(operationQueue.removeFirst(), duration: 1, moveEnd: {
+            cube.components[CubeRotateComponent.self] = CubeRotateComponent(isOperating: false)
         })
-        cubeRoot.components[CubeRotateComponent.self] = rotateComponent
     }
 }

@@ -1,2 +1,6 @@
 **/wttch.xcuserdatad/
 **/Package.resolved
+
+.DS_Store
+._*
+__MACOSX/

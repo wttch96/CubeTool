@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		4989888F2F1E2BD500D4B8C8 /* SwiftLogMacro in Frameworks */ = {isa = PBXBuildFile; productRef = 4989888E2F1E2BD500D4B8C8 /* SwiftLogMacro */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,25 +23,13 @@
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
-/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-		49898ACC2F247DBE00D4B8C8 /* Exceptions for "CubeTool" folder in "Compile Sources" phase from "CubeTool" target */ = {
-			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
-			buildPhase = 49661D042CC647FB00D141B0 /* Sources */;
-			membershipExceptions = (
-				Resource/Formula.json,
-			);
-		};
-/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		49661D0A2CC647FB00D141B0 /* CubeTool */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				49078BDB2CD8B32E0017954D /* Exceptions for "CubeTool" folder in "CubeTool" target */,
-				49898ACC2F247DBE00D4B8C8 /* Exceptions for "CubeTool" folder in "Compile Sources" phase from "CubeTool" target */,
 			);
 			explicitFileTypes = {
-				"Resource/State/F2L/F2L-35.json" = text.json;
 			};
 			path = CubeTool;
 			sourceTree = "<group>";
@@ -54,7 +41,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4989888F2F1E2BD500D4B8C8 /* SwiftLogMacro in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -105,7 +91,6 @@
 			);
 			name = CubeTool;
 			packageProductDependencies = (
-				4989888E2F1E2BD500D4B8C8 /* SwiftLogMacro */,
 			);
 			productName = CubeTool;
 			productReference = 49661D082CC647FB00D141B0 /* CubeTool.app */;
@@ -136,7 +121,6 @@
 			mainGroup = 49661CFF2CC647FB00D141B0;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				4989888D2F1E2BD500D4B8C8 /* XCRemoteSwiftPackageReference "SwiftLogMacro" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 49661D092CC647FB00D141B0 /* Products */;
@@ -303,7 +287,7 @@
 				CODE_SIGN_ENTITLEMENTS = CubeTool/CubeTool.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"CubeTool/Preview Content\"";
 				DEVELOPMENT_TEAM = B2QC3G5H48;
@@ -339,7 +323,7 @@
 				CODE_SIGN_ENTITLEMENTS = CubeTool/CubeTool.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"CubeTool/Preview Content\"";
 				DEVELOPMENT_TEAM = B2QC3G5H48;
@@ -390,24 +374,9 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		4989888D2F1E2BD500D4B8C8 /* XCRemoteSwiftPackageReference "SwiftLogMacro" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/wttch96/SwiftLogMacro";
-			requirement = {
-				kind = exactVersion;
-				version = 0.0.2;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
 
-/* Begin XCSwiftPackageProductDependency section */
-		4989888E2F1E2BD500D4B8C8 /* SwiftLogMacro */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 4989888D2F1E2BD500D4B8C8 /* XCRemoteSwiftPackageReference "SwiftLogMacro" */;
-			productName = SwiftLogMacro;
-		};
-/* End XCSwiftPackageProductDependency section */
+
+
 	};
 	rootObject = 49661D002CC647FB00D141B0 /* Project object */;
 }

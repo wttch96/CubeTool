@@ -7,9 +7,8 @@
 
 import Foundation
 import SceneKit
-import SwiftLogMacro
+import OSLog
 
-@Log
 class CubeNode: SCNNode {
     var pieceNodes: [[[PieceNode]]] = []
     var stickerType: CubeStateType = .f2l
@@ -124,7 +123,7 @@ class CubeNode: SCNNode {
         }
         
         let op = moveOperator[moves[current]]!
-        logger.info("开始执行:\(moves[current])")
+        logger.info("开始执行:\(String(describing: moves[current]))")
         
         guard !isRotating else { return }
         isRotating = true
@@ -169,7 +168,7 @@ class CubeNode: SCNNode {
             }
         ])
         wrapNode.runAction(action1) {
-            self.logger.info("结束执行:\(moves[current])")
+            self.logger.info("结束执行:\(String(describing: moves[current]))")
             DispatchQueue.main.async {
                 self.executeMoves(moves, duration: duration, current: current + 1, action: action)
             }
@@ -219,6 +218,8 @@ class CubeNode: SCNNode {
         ])
         wrapNode.runAction(action)
     }
+
+    private let logger = Logger(subsystem: "com.wttch.CubeTool", category: "CubeNode")
 
     @available(*, unavailable)
     required init?(coder: NSCoder) {
