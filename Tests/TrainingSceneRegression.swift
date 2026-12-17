@@ -14,6 +14,21 @@ struct TrainingSceneRegression {
     static func main() throws {
         let root = URL(fileURLWithPath:CommandLine.arguments[1])
         let sessions = try TrainingLibrary.load(directory:root).map { try TrainingSession(entry:$0) }
+        // 用 sRGB 相对亮度量化区分度，防止改主题时把 OLL 灰重新调得接近黄色。
+        func luminance(_ id: Int) -> Double {
+            let (r,g,b) = TrainingPalette.rgb(id)
+            func linear(_ x: Double) -> Double {
+                x <= 0.04045 ? x / 12.92 : pow((x + 0.055) / 1.055, 2.4)
+            }
+            return 0.2126 * linear(r) + 0.7152 * linear(g) + 0.0722 * linear(b)
+        }
+        let yellow = luminance(0)
+        let gray = luminance(TrainingCube.MaskTone.oll.rawValue)
+        let contrast = (yellow + 0.05) / (gray + 0.05)
+        guard contrast >= 6, gray < luminance(TrainingCube.MaskTone.f2l.rawValue) else {
+            throw Mismatch(caseID:"OLL palette contrast",frame:0)
+        }
+        print(String(format:"PASS: OLL yellow to charcoal palette contrast %.2f:1",contrast))
         let renderer = TrainingScene()
         var frames = 0
         func intVector(_ v: SCNVector3) -> SIMD3<Int> {

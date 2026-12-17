@@ -491,7 +491,7 @@ struct TrainingRegression {
             if session.entry.stage == .oll {
                 try check(expected.filter { $0 }.count == 12,
                           "OLL 顶层 21 张贴纸保留 9 张黄片，其余 12 张灰色")
-                try check(start.displayFace(0) == start.face(0).map { $0 == 0 ? 0 : -1 },
+                try check(start.displayFace(0) == start.face(0).map { $0 == 0 ? 0 : TrainingCube.MaskTone.oll.rawValue },
                           "OLL 顶面缩略图只显示黄色和灰色")
                 let imported = try TrainingFacelets.decode(TrainingFacelets.encode(start))
                 try check(session.replacingInitial(imported).boards[0].stickers.map(\.displayColor) ==
@@ -501,8 +501,12 @@ struct TrainingRegression {
             for board in session.boards {
                 try check(board.stickers.map(\.isMutedForTraining) == expected,
                           "起点及跳步快照必须遮罩同一组贴纸：" + session.entry.id)
-                try check(board.stickers.allSatisfy { !$0.isMutedForTraining || $0.displayColor == -1 },
-                          "2D 与 3D 读取同一贴纸显示色")
+                let tone: TrainingCube.MaskTone = session.entry.stage == .oll ? .oll : .f2l
+                try check(board.stickers.allSatisfy {
+                    $0.displayColor == ($0.isMutedForTraining ? tone.rawValue : $0.color)
+                }, "2D 与 3D 读取同一贴纸显示色")
+                try check(board.stickers.map(\.trainingMask) == start.stickers.map(\.trainingMask),
+                          "转动后仍保留同一遮罩色调")
             }
         }
         print("PASS: movable F2L and OLL masks, PLL colors, undo and export unaffected")

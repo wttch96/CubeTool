@@ -112,14 +112,20 @@ enum TrainingNotation {
 /// 只用整数表示 54 张贴纸的位置和朝向，每次转完精确落回格点。
 /// 3D 动画不参与逻辑计算，快进、倒退及重播都不会积累浮点误差。
 struct TrainingCube: Equatable {
+    enum MaskTone: Int, CaseIterable {
+        case f2l = -1
+        case oll = -2
+    }
+
     struct Sticker: Equatable {
         var cell: SIMD3<Int>
         var normal: SIMD3<Int>
         let color: Int
         // 这是起始态上「可忽略贴纸」的展示标记，并非贴纸颜色。
         // 逐步转动会复制贴纸并改变坐标，标记自然跟着同一张贴纸移动。
-        var isMutedForTraining = false
-        var displayColor: Int { isMutedForTraining ? -1 : color }
+        var trainingMask: MaskTone? = nil
+        var isMutedForTraining: Bool { trainingMask != nil }
+        var displayColor: Int { trainingMask?.rawValue ?? color }
     }
 
     static let normals: [SIMD3<Int>] = [
@@ -189,9 +195,11 @@ struct TrainingCube: Equatable {
             var marked = sticker
             let isTopLayer = sticker.cell.y == 1
             switch stage {
-            case .f2l: marked.isMutedForTraining = lastLayer.contains(sticker.cell)
-            case .oll: marked.isMutedForTraining = isTopLayer && sticker.color != 0
-            case .pll: marked.isMutedForTraining = false
+            case .f2l: marked.trainingMask = lastLayer.contains(sticker.cell) ? .f2l : nil
+            // OLL 用更深的石墨灰衬托黄色，F2L 继续用原灰色；
+            // 色调跟随贴纸身份，转出顶层时也不重新着色。
+            case .oll: marked.trainingMask = isTopLayer && sticker.color != 0 ? .oll : nil
+            case .pll: marked.trainingMask = nil
             }
             return marked
         })

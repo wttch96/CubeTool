@@ -36,7 +36,7 @@ final class TrainingScene: TrainingPlaybackRenderer {
             blocks[[x,y,z]] = node
         }}}
 
-        for color in -1..<6 {
+        for color in TrainingCube.MaskTone.allCases.map(\.rawValue) + Array(0..<6) {
             let tile = SCNPlane(width:0.84,height:0.84)
             tile.cornerRadius = 0.10
             tile.firstMaterial?.diffuse.contents = Self.platformColor(scanColors.indices.contains(color) ? scanColors[color].tuple : TrainingPalette.rgb(color))
@@ -111,6 +111,7 @@ enum TrainingPalette {
         case 3: (0.96,0.96,0.98)
         case 4: (1,0.42,0.13)
         case 5: (0.16,0.42,0.92)
+        case TrainingCube.MaskTone.oll.rawValue: (0.23,0.25,0.28)
         default: (0.42,0.45,0.50)
         }
     }
