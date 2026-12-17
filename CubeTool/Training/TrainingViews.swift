@@ -168,7 +168,7 @@ private struct TrainingCaseRow: View {
                             .accessibilityLabel("已熟记")
                     }
                 }
-                Text(custom != nil ? "自定义起始状态" : session.moves.map(\.label).joined(separator:" "))
+                Text(custom != nil ? "自定义起始状态" : session.entry.formula)
                     .font(.caption.monospaced())
                     .foregroundStyle(.secondary)
                     .lineLimit(2)
@@ -391,6 +391,23 @@ private struct TrainingDetail: View {
                                     showsPLLArrows:standard.entry.stage == .pll && cursor == 0)
                         .frame(width: standard.entry.stage == .pll ? 84 : 56,
                                height: standard.entry.stage == .pll ? 84 : 56)
+                }
+                if session.moves == standard.moves {
+                    Text(standard.entry.formula)
+                        .font(.body.monospaced())
+                        .textSelection(.enabled)
+                        .accessibilityLabel("GAN 公式：" + standard.entry.formula)
+                    let alternatives = (standard.entry.alternateFormulas ?? []).compactMap { formula in
+                        (try? TrainingSession(entry:standard.entry, formula:formula,
+                                              initial:session.boards[0])).map { (formula, $0) }
+                    }
+                    ForEach(alternatives, id:\.0) { formula, alternate in
+                        Button { playback.replace(with:alternate) } label: {
+                            Label("另解：" + formula, systemImage:"arrow.triangle.branch")
+                                .font(.caption.monospaced())
+                        }
+                        .buttonStyle(.bordered)
+                    }
                 }
                 if let guide = TrainingMemory.guide(for:session.moves) {
                     DisclosureGroup {

@@ -1,4 +1,5 @@
-OLL/PLL 主公式改编自 linluiben/cfop-tracker（MIT）。
+本版 119 条主公式及 2 条 PLL 另解按用户提供的 GAN CFOP 图表整理；不包含原图。
+回归参考使用 linluiben/cfop-tracker 的独立魔方模型（MIT）。
 https://github.com/linluiben/cfop-tracker/blob/130d32b055be06bad2e1b498f929d0ac67f1d057/js/algs.js
 
 MIT License

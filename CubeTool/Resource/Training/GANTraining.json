@@ -1,0 +1,981 @@
+[
+  {
+    "id": "F2L-01",
+    "title": "F2L 01",
+    "stage": "F2L",
+    "group": "棱角翻面",
+    "formula": "(R U' R' U) y' (R' U2 R U' U') (R' U R)",
+    "initialFacelets": "RULUUULFRURFFRRRRRBUBFFRFFFDDDDDDDDDFBULLLLLLULUBBBBBB"
+  },
+  {
+    "id": "F2L-02",
+    "title": "F2L 02",
+    "stage": "F2L",
+    "group": "角里棱外",
+    "formula": "(U R U' R' U') y' (R' U R)",
+    "initialFacelets": "UUFUULBRURUUBRRRRRUFFFFUFFFDDDDDDDDDBFLLLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "F2L-03",
+    "title": "F2L 03",
+    "stage": "F2L",
+    "group": "角里棱外",
+    "formula": "(R' F' R U) (R U' R' F)",
+    "initialFacelets": "UUFUUFUULBRRBRRRRRFFUFFUFFFDDDDDDDDDBLLLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-04",
+    "title": "F2L 04",
+    "stage": "F2L",
+    "group": "棱角翻面",
+    "formula": "(R U R' U') (R U2 R' U') (R U R')",
+    "initialFacelets": "RUUUUURULBRLRRRFRRUBUFFFFFDDDRDDDDDDFFBLLLLLLFLUBBBBBB"
+  },
+  {
+    "id": "F2L-05",
+    "title": "F2L 05",
+    "stage": "F2L",
+    "group": "棱角翻面",
+    "formula": "(R F) U (R U' R' F') (U' R')",
+    "initialFacelets": "UUUUUUFLLURRFRRFRRUUFFFRFFDDDRDDDDDDLFRLLLLLLBBBBBBBBB"
+  },
+  {
+    "id": "F2L-06",
+    "title": "F2L 06",
+    "stage": "F2L",
+    "group": "角里棱外",
+    "formula": "y' (R' U' R U) (R' U' R)",
+    "initialFacelets": "FUUUUURRRUBBURRFRRFFBFFFFFDDDRDDDDDDLRULLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "F2L-07",
+    "title": "F2L 07",
+    "stage": "F2L",
+    "group": "角里棱外",
+    "formula": "(R U' R' U) (R U' R')",
+    "initialFacelets": "UULUUFFUBRRURRRFRRUBUFFUFFDDDRDDDDDDFFRLLLLLLBLLBBBBBB"
+  },
+  {
+    "id": "F2L-08",
+    "title": "F2L 08",
+    "stage": "F2L",
+    "group": "棱角翻面",
+    "formula": "(R U' R' U) (R U' U' R' U) (R U' R')",
+    "initialFacelets": "FUFUUUUUBURURRRDRRBLLFFFFFRDDFDDDDDDUBRLLLLLLLFRBBBBBB"
+  },
+  {
+    "id": "F2L-09",
+    "title": "F2L 09",
+    "stage": "F2L",
+    "group": "棱角翻面",
+    "formula": "(R U) F (R U R' U') F' R'",
+    "initialFacelets": "UUUFUURUFLRRFRRDRRFLUFFRFFRDDFDDDDDDLUULLLLLLBBBBBBBBB"
+  },
+  {
+    "id": "F2L-10",
+    "title": "F2L 10",
+    "stage": "F2L",
+    "group": "角里棱外",
+    "formula": "y' (R' U R U') (R' U R)",
+    "initialFacelets": "UURUUUBRLULUURRDRRUFFFFFFFRDDFDDDDDDBBLLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "F2L-11",
+    "title": "F2L 11",
+    "stage": "F2L",
+    "group": "角里棱外",
+    "formula": "(R U R' U') (R U R')",
+    "initialFacelets": "RUFUUFUUFLRRRRRDRRLLUFFUFFRDDFDDDDDDUBBLLLLLLUFBBBBBBB"
+  },
+  {
+    "id": "F2L-12",
+    "title": "F2L 12",
+    "stage": "F2L",
+    "group": "棱里角外",
+    "formula": "(R U R' U')2 (R U R')",
+    "initialFacelets": "RURUUUUUDFFBRRRLRRLLRFFFFFFDDUDDDDDDFBBLLLLLLURUBBBBBB"
+  },
+  {
+    "id": "F2L-13",
+    "title": "F2L 13",
+    "stage": "F2L",
+    "group": "棱里角外",
+    "formula": "(R U' R' U) y' (R' U R)",
+    "initialFacelets": "UUBUUUULDFFLFRRURRRURFFRFFLDDFDDDDDDBBFLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-14",
+    "title": "F2L 14",
+    "stage": "F2L",
+    "group": "棱角都外",
+    "formula": "y' (R' U2) (R U R' U' R)",
+    "initialFacelets": "UUFUUURRDFLUURRURRFFRFFBFFBDDLDDDDDDBFULLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "F2L-15",
+    "title": "F2L 15",
+    "stage": "F2L",
+    "group": "底色朝上",
+    "formula": "y' U' (R' U2) (R U' R' U R)",
+    "initialFacelets": "BURRUURUDFLUURRURRUFRFFBFFLDDFDDDDDDUFBLLLLLLFRLBBBBBB"
+  },
+  {
+    "id": "F2L-16",
+    "title": "F2L 16",
+    "stage": "F2L",
+    "group": "底色朝上",
+    "formula": "y' (R' U R U' U') (R' U' R)",
+    "initialFacelets": "URUUUUUUDFRRURRFRRLLRFFBFFRDDUDDDDDDFFBLLLLLLBFLBBBBBB"
+  },
+  {
+    "id": "F2L-17",
+    "title": "F2L 17",
+    "stage": "F2L",
+    "group": "棱角都外",
+    "formula": "F U (R U' R' F') (R U' R')",
+    "initialFacelets": "UUFUURLLDFFUBRRURRBURFFUFFFDDRDDDDDDBFULLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "F2L-18",
+    "title": "F2L 18",
+    "stage": "F2L",
+    "group": "棱角都外",
+    "formula": "U (R U' R' U') (R U' R' U) (R U' R')",
+    "initialFacelets": "UUUUUUBFDFRFFRRLRRRRRFFUFFUDDBDDDDDDFBULLLLLLRLLBBBBBB"
+  },
+  {
+    "id": "F2L-19",
+    "title": "F2L 19",
+    "stage": "F2L",
+    "group": "底色朝上",
+    "formula": "(R U' R' U2) (R U R')",
+    "initialFacelets": "UUUFUUUUDFBBLRRFRRFFRFFUFFRDDUDDDDDDBRLLLLLLLLRRBBBBBB"
+  },
+  {
+    "id": "F2L-20",
+    "title": "F2L 20",
+    "stage": "F2L",
+    "group": "底色朝上",
+    "formula": "U (R U' U') (R' U R U' R')",
+    "initialFacelets": "LFFUUUFUDFRULRRBRRUBRFFUFFUDDRDDDDDDBFRLLLLLLLRUBBBBBB"
+  },
+  {
+    "id": "F2L-21",
+    "title": "F2L 21",
+    "stage": "F2L",
+    "group": "棱角都外",
+    "formula": "(R U' U') (R' U' R U R')",
+    "initialFacelets": "UUFUUFRUDFRRLRRLRRUBRFFUFFUDDBDDDDDDFFBLLLLLLURLBBBBBB"
+  },
+  {
+    "id": "F2L-22",
+    "title": "F2L 22",
+    "stage": "F2L",
+    "group": "棱里角外",
+    "formula": "U' (R U' R' U2) (R U' R')",
+    "initialFacelets": "FUUUUUBUFRRRRRRURRUFDFFFFFLDDFDDDDDDUBLLLLLLLBLRBBBBBB"
+  },
+  {
+    "id": "F2L-23",
+    "title": "F2L 23",
+    "stage": "F2L",
+    "group": "棱里角外",
+    "formula": "U' (R U R') y' (U R' U' R)",
+    "initialFacelets": "UULUURUUFRUFFRRFRRBFDFFRFFRDDUDDDDDDLLRLLLLLLUBBBBBBBB"
+  },
+  {
+    "id": "F2L-24",
+    "title": "F2L 24",
+    "stage": "F2L",
+    "group": "化简插入",
+    "formula": "y' U (R' U R U') (R' U' R)",
+    "initialFacelets": "UULUUURRFRBFURRLRRFFDFFFFFUDDBDDDDDDBLULLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-25",
+    "title": "F2L 25",
+    "stage": "F2L",
+    "group": "简单插入",
+    "formula": "y' (R' U' R)",
+    "initialFacelets": "RUURUUUUFRBBURRURRFFDFFRFFRDDBDDDDDDFFLLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "F2L-26",
+    "title": "F2L 26",
+    "stage": "F2L",
+    "group": "化简插入",
+    "formula": "y' U (R' U' R U') (R' U' R)",
+    "initialFacelets": "URRUUULUFRBBURRRRRBRDFFLFFUDDFDDDDDDFFULLLLLLUFLBBBBBB"
+  },
+  {
+    "id": "F2L-27",
+    "title": "F2L 27",
+    "stage": "F2L",
+    "group": "化简插入",
+    "formula": "y' (R U' U') (R'2 U') (R2 U' R')",
+    "initialFacelets": "UULUURFUFRFFURRURRUFDFFBFFBDDLDDDDDDBLRLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-28",
+    "title": "F2L 28",
+    "stage": "F2L",
+    "group": "棱角都外",
+    "formula": "(l U) (r U' r' U') l'",
+    "initialFacelets": "RFUUUUUFFRBBURRURRFRDFFRFFRDDBDDDDDDFLLLLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "F2L-29",
+    "title": "F2L 29",
+    "stage": "F2L",
+    "group": "棱角同色",
+    "formula": "U' (R U' U') (R' U2) (R U' R')",
+    "initialFacelets": "LUFFUUBUFRLRRRRBRRRFDFFUFFLDDUDDDDDDURULLLLLLUBFBBBBBB"
+  },
+  {
+    "id": "F2L-30",
+    "title": "F2L 30",
+    "stage": "F2L",
+    "group": "棱角同色",
+    "formula": "U' (R U R' U') (R U' U' R')",
+    "initialFacelets": "FFRUUULUFRLBRRRLRRBFDFFUFFFDDUDDDDDDUBULLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-31",
+    "title": "F2L 31",
+    "stage": "F2L",
+    "group": "简单插入",
+    "formula": "U R U' R'",
+    "initialFacelets": "UULUUFUUFRRUBRRURRFFDFFUFFFDDRDDDDDDBLLLLLLLLBRRBBBBBB"
+  },
+  {
+    "id": "F2L-32",
+    "title": "F2L 32",
+    "stage": "F2L",
+    "group": "棱里角外",
+    "formula": "U' (R U' U' R' U) (R U R')",
+    "initialFacelets": "BUUUUUUURDBLRRRBRRRLFFFFFFUDDRDDDDDDURFLLLLLLFFLBBBBBB"
+  },
+  {
+    "id": "F2L-33",
+    "title": "F2L 33",
+    "stage": "F2L",
+    "group": "棱里角外",
+    "formula": "y' U (R' U' R) d' (R U R')",
+    "initialFacelets": "UUUUUUBFRDRLFRRFRRRUFFFRFFRDDUDDDDDDLLULLLLLLFBBBBBBBB"
+  },
+  {
+    "id": "F2L-34",
+    "title": "F2L 34",
+    "stage": "F2L",
+    "group": "简单插入",
+    "formula": "y' U' (R' U R)",
+    "initialFacelets": "UUUUUUBRRDRRURRRRRUFFFFLFFUDDFDDDDDDFFLLLLLLLBBLBBBBBB"
+  },
+  {
+    "id": "F2L-35",
+    "title": "F2L 35",
+    "stage": "F2L",
+    "group": "棱角同色",
+    "formula": "y' U (R' U' R U' U') (R' U R)",
+    "initialFacelets": "BUURUUBURDRFURRURRRLFFFBFFLDDFDDDDDDUFULLLLLLRFLBBBBBB"
+  },
+  {
+    "id": "F2L-36",
+    "title": "F2L 36",
+    "stage": "F2L",
+    "group": "棱角同色",
+    "formula": "y' U (R' U2 R U' U') (R' U R)",
+    "initialFacelets": "BRLUUURURDRFURRBRRFBFFFFFFLDDUDDDDDDRLULLLLLLUFUBBBBBB"
+  },
+  {
+    "id": "F2L-37",
+    "title": "F2L 37",
+    "stage": "F2L",
+    "group": "棱角都外",
+    "formula": "(R U' R' U2) y' (R' U' R)",
+    "initialFacelets": "UUUUURRRRDFLFRRRRRUUFFFUFFUDDFDDDDDDLLBLLLLLLFBBBBBBBB"
+  },
+  {
+    "id": "F2L-38",
+    "title": "F2L 38",
+    "stage": "F2L",
+    "group": "化简插入",
+    "formula": "(R U' R' U) (R U' R' U2) (R U' R')",
+    "initialFacelets": "UUBUUULFRDBLFRRFRRURFFFUFFRDDUDDDDDDBLFLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-39",
+    "title": "F2L 39",
+    "stage": "F2L",
+    "group": "化简插入",
+    "formula": "U' (R U R' U) (R U R')",
+    "initialFacelets": "UUBFUUFURDFLBRRURRLLFFFUFFFDDRDDDDDDBRULLLLLLURRBBBBBB"
+  },
+  {
+    "id": "F2L-40",
+    "title": "F2L 40",
+    "stage": "F2L",
+    "group": "简单插入",
+    "formula": "(R U R')",
+    "initialFacelets": "FFUUUUUURDRRFRRFRRLLFFFUFFUDDLDDDDDDUBBLLLLLLBRRBBBBBB"
+  },
+  {
+    "id": "F2L-41",
+    "title": "F2L 41",
+    "stage": "F2L",
+    "group": "化简插入",
+    "formula": "U' (R U' R' U) (R U R')",
+    "initialFacelets": "UUFUUFBURDRRRRRURRRLFFFUFFBDDLDDDDDDFFULLLLLLUBLBBBBBB"
+  },
+  {
+    "id": "OLL-01",
+    "title": "OLL 1",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U' U') (R2' F R F') U2 (R' F R F')",
+    "initialFacelets": "BLFBUFRRRUUURRRRRRFUBFFFFFFDDDDDDDDDUUULLLLLLLULBBBBBB"
+  },
+  {
+    "id": "OLL-02",
+    "title": "OLL 2",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "F (R U R' U') F' f (R U R' U') f'",
+    "initialFacelets": "BLRBUFFRRFUBRRRRRRLUUFFFFFFDDDDDDDDDUUULLLLLLUULBBBBBB"
+  },
+  {
+    "id": "OLL-03",
+    "title": "OLL 3",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "f (R U R' U') f' U' F (R U R' U') F'",
+    "initialFacelets": "BBRLUFLRUFUURRRRRRBULFFFFFFDDDDDDDDDRUULLLLLLFUUBBBBBB"
+  },
+  {
+    "id": "OLL-04",
+    "title": "OLL 4",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "f (R U R' U') f' U F (R U R' U') F'",
+    "initialFacelets": "LLUBURFFRUUBRRRRRRUUBFFFFFFDDDDDDDDDUURLLLLLLLUFBBBBBB"
+  },
+  {
+    "id": "OLL-05",
+    "title": "OLL 5",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' U2) (R U R' U) r",
+    "initialFacelets": "RRFBUUBUULLURRRRRRRFBFFFFFFDDDDDDDDDFUULLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "OLL-06",
+    "title": "OLL 6",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U' U') (R' U' R U' r')",
+    "initialFacelets": "FUUFUURRBULLRRRRRRUULFFFFFFDDDDDDDDDUUBLLLLLLFBRBBBBBB"
+  },
+  {
+    "id": "OLL-07",
+    "title": "OLL 7",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U R' U) (R U' U' r')",
+    "initialFacelets": "RUFUUFULLBUURRRRRRBUUFFFFFFDDDDDDDDDFRRLLLLLLLBUBBBBBB"
+  },
+  {
+    "id": "OLL-08",
+    "title": "OLL 8",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' U' R U') (R' U2 r)",
+    "initialFacelets": "ULLUUBRUBUUFRRRRRRUFLFFFFFFDDDDDDDDDRRBLLLLLLUUFBBBBBB"
+  },
+  {
+    "id": "OLL-09",
+    "title": "OLL 9",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U') (R' F) (R2 U R' U') F'",
+    "initialFacelets": "FURUUFBBUFUBRRRRRRUULFFFFFFDDDDDDDDDULLLLLLLLURRBBBBBB"
+  },
+  {
+    "id": "OLL-10",
+    "title": "OLL 10",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U) (R' F R F') (R U' U' R')",
+    "initialFacelets": "BBUUURRUFLUBRRRRRRFFUFFFFFFDDDDDDDDDRLULLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "OLL-11",
+    "title": "OLL 11",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' R2 U R' U) (R U' U' R' U) M'",
+    "initialFacelets": "FLLBUUUUBRRURRRRRRRFUFFFFFFDDDDDDDDDLUFLLLLLLBUUBBBBBB"
+  },
+  {
+    "id": "OLL-12",
+    "title": "OLL 12",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "M' (R' U' R U') (R' U2 R U') M",
+    "initialFacelets": "UUFFUUBLLURRRRRRRRUUFFFFFFFDDDDDDDDDBULLLLLLLUBRBBBBBB"
+  },
+  {
+    "id": "OLL-13",
+    "title": "OLL 13",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "f (R U) (R2 U') (R' U R U') f'",
+    "initialFacelets": "RRUUUULBBRLLRRRRRRBUUFFFFFFDDDDDDDDDFFULLLLLLFUUBBBBBB"
+  },
+  {
+    "id": "OLL-14",
+    "title": "OLL 14",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R' F) (R U R' F' R) (F U' F')",
+    "initialFacelets": "RFLUUUBRURBFRRRRRRUUFFFFFFFDDDDDDDDDULLLLLLLLUUBBBBBBB"
+  },
+  {
+    "id": "OLL-15",
+    "title": "OLL 15",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' U' r) (R' U' R U) (r' U r)",
+    "initialFacelets": "RRFUUUBBULFURRRRRRRUBFFFFFFDDDDDDDDDFLULLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "OLL-16",
+    "title": "OLL 16",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U r') (R U R' U') (r U' r')",
+    "initialFacelets": "FFUUUURRBUBLRRRRRRUULFFFFFFDDDDDDDDDULBLLLLLLFURBBBBBB"
+  },
+  {
+    "id": "OLL-17",
+    "title": "OLL 17",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(l U' l') f (R2 B R' U R' U' f')",
+    "initialFacelets": "URFBULFFULURRRRRRRLUBFFFFFFDDDDDDDDDBUULLLLLLUURBBBBBB"
+  },
+  {
+    "id": "OLL-18",
+    "title": "OLL 18",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U R' U) (R U' U' r') (r' U' R U') (R' U2 r)",
+    "initialFacelets": "ULUBUFLRRFURRRRRRRUUUFFFFFFDDDDDDDDDLUFLLLLLLBUBBBBBBB"
+  },
+  {
+    "id": "OLL-19",
+    "title": "OLL 19",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' R U) (R U R' U' r) (R'2 F R F')",
+    "initialFacelets": "ULUFUBFRRUUFRRRRRRLUBFFFFFFDDDDDDDDDLUULLLLLLRUBBBBBBB"
+  },
+  {
+    "id": "OLL-20",
+    "title": "OLL 20",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U R' U') M'2 U (R U' R' U') M'",
+    "initialFacelets": "URUBUFULUBUBRRRRRRRURFFFFFFDDDDDDDDDFUFLLLLLLLULBBBBBB"
+  },
+  {
+    "id": "OLL-21",
+    "title": "OLL 21",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U' U') (R' U' R U R' U') (R U' R')",
+    "initialFacelets": "LURUUULURFBBRRRRRRUFUFFFFFFDDDDDDDDDBRFLLLLLLULUBBBBBB"
+  },
+  {
+    "id": "OLL-22",
+    "title": "OLL 22",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U' U') (R'2 U') (R2 U') (R'2 U') (U' R)",
+    "initialFacelets": "FULUUUBULBRFRRRRRRRBUFFFFFFDDDDDDDDDUFULLLLLLULRBBBBBB"
+  },
+  {
+    "id": "OLL-23",
+    "title": "OLL 23",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R2 D') (R U' U' R' D) (R U' U' R)",
+    "initialFacelets": "RUBUUUUUUBRLRRRRRRFFRFFFFFFDDDDDDDDDFLLLLLLLLUBUBBBBBB"
+  },
+  {
+    "id": "OLL-24",
+    "title": "OLL 24",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U R' U') (r' F R F')",
+    "initialFacelets": "FUUUUURUURRBRRRRRRUFFFFFFFFDDDDDDDDDLLBLLLLLLLBUBBBBBB"
+  },
+  {
+    "id": "OLL-25",
+    "title": "OLL 25",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "F' (r U R' U') (r' F R)",
+    "initialFacelets": "FUUUUUUUBRRBRRRRRRFFUFFFFFFDDDDDDDDDULLLLLLLLLBRBBBBBB"
+  },
+  {
+    "id": "OLL-26",
+    "title": "OLL 26",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U' U') (R' U' R U' R')",
+    "initialFacelets": "FUUUUURUBULLRRRRRRUFLFFFFFFDDDDDDDDDUBBLLLLLLFRRBBBBBB"
+  },
+  {
+    "id": "OLL-27",
+    "title": "OLL 27",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U) (R U' U' R')",
+    "initialFacelets": "RUFUUUUULBBURRRRRRBFUFFFFFFDDDDDDDDDFRRLLLLLLLLUBBBBBB"
+  },
+  {
+    "id": "OLL-28",
+    "title": "OLL 28",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U R' U') (r' R U) (R U' R')",
+    "initialFacelets": "UUUUUFUBURURRRRRRRFUFFFFFFFDDDDDDDDDLLLLLLLLLBRBBBBBBB"
+  },
+  {
+    "id": "OLL-29",
+    "title": "OLL 29",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U') (R U' R' F' U' F) (R U R')",
+    "initialFacelets": "RUUUUFRRUFUBRRRRRRUULFFFFFFDDDDDDDDDFLBLLLLLLLBUBBBBBB"
+  },
+  {
+    "id": "OLL-30",
+    "title": "OLL 30",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "f (R U) (R2 U' R' U) (R2 U' R') f'",
+    "initialFacelets": "URUBUUBUBUFFRRRRRRRLLFFFFFFDDDDDDDDDFUULLLLLLRULBBBBBB"
+  },
+  {
+    "id": "OLL-31",
+    "title": "OLL 31",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' F' U F) (r U' r' U' r)",
+    "initialFacelets": "UBRUUFUUFLUBRRRRRRRRUFFFFFFDDDDDDDDDLLFLLLLLLUUBBBBBBB"
+  },
+  {
+    "id": "OLL-32",
+    "title": "OLL 32",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U) (B' U') (R' U R B R')",
+    "initialFacelets": "LBUFUUFUUFRRRRRRRRULLFFFFFFDDDDDDDDDBURLLLLLLBUUBBBBBB"
+  },
+  {
+    "id": "OLL-33",
+    "title": "OLL 33",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U') (R' F R F')",
+    "initialFacelets": "FFUUUURRURBBRRRRRRUUFFFFFFFDDDDDDDDDLLBLLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "OLL-34",
+    "title": "OLL 34",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R2 U') (R' F) (R U R U' F')",
+    "initialFacelets": "RFFUUUURURBURRRRRRLUFFFFFFFDDDDDDDDDULBLLLLLLLUBBBBBBB"
+  },
+  {
+    "id": "OLL-35",
+    "title": "OLL 35",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U' U') (R'2 F R F') (R U' U' R')",
+    "initialFacelets": "URRBUUBUUBLURRRRRRUFRFFFFFFDDDDDDDDDFULLLLLLLFULBBBBBB"
+  },
+  {
+    "id": "OLL-36",
+    "title": "OLL 36",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R' U' R U') (R' U R U) (l U' R' U)",
+    "initialFacelets": "URLUUBRUURUURRRRRRULFFFFFFFDDDDDDDDDFFBLLLLLLBULBBBBBB"
+  },
+  {
+    "id": "OLL-37",
+    "title": "OLL 37",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "F (R U' R' U') (R U R' F')",
+    "initialFacelets": "UUFUUFBBUBUURRRRRRUURFFFFFFDDDDDDDDDRRLLLLLLLLLFBBBBBB"
+  },
+  {
+    "id": "OLL-38",
+    "title": "OLL 38",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U) (R U' R' U') (R' F R F')",
+    "initialFacelets": "RUUUUFURLUURRRRRRRLUFFFFFFFDDDDDDDDDFBBLLLLLLBLUBBBBBB"
+  },
+  {
+    "id": "OLL-39",
+    "title": "OLL 39",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' F' U' F) U (R U2 R')",
+    "initialFacelets": "BBUUUUULFLRRRRRRRRRUUFFFFFFDDDDDDDDDUFFLLLLLLBULBBBBBB"
+  },
+  {
+    "id": "OLL-40",
+    "title": "OLL 40",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R' F) (R U R' U') F' (U R)",
+    "initialFacelets": "ULBUUUFFURRLRRRRRRLUFFFFFFFDDDDDDDDDBBULLLLLLUURBBBBBB"
+  },
+  {
+    "id": "OLL-41",
+    "title": "OLL 41",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U) (R U' U' R') F (R U R' U') F'",
+    "initialFacelets": "FUFUUFURUBURRRRRRRLURFFFFFFDDDDDDDDDLBBLLLLLLULUBBBBBB"
+  },
+  {
+    "id": "OLL-42",
+    "title": "OLL 42",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R' U' R U') (R' U2 R) F (R U R' U') F'",
+    "initialFacelets": "UFUUURBUBRUFRRRRRRULUFFFFFFDDDDDDDDDFBLLLLLLLRULBBBBBB"
+  },
+  {
+    "id": "OLL-43",
+    "title": "OLL 43",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(B' U') (R' U R B)",
+    "initialFacelets": "UFLUUBUULUUURRRRRRRRFFFFFFFDDDDDDDDDBLFLLLLLLBURBBBBBB"
+  },
+  {
+    "id": "OLL-44",
+    "title": "OLL 44",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "f (R U R' U') f'",
+    "initialFacelets": "RFUBUURUUFRBRRRRRRFLLFFFFFFDDDDDDDDDUUULLLLLLLUBBBBBBB"
+  },
+  {
+    "id": "OLL-45",
+    "title": "OLL 45",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "F (R U R' U') F'",
+    "initialFacelets": "RFUUUURRUFBBRRRRRRFULFFFFFFDDDDDDDDDULULLLLLLLUBBBBBBB"
+  },
+  {
+    "id": "OLL-46",
+    "title": "OLL 46",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R' U') (R' F R F') (U R)",
+    "initialFacelets": "UULFULUULUUURRRRRRRRFFFFFFFDDDDDDDDDBUFLLLLLLBBRBBBBBB"
+  },
+  {
+    "id": "OLL-47",
+    "title": "OLL 47",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "b' (U' R' U R)2 b",
+    "initialFacelets": "LUBFUULBFURURRRRRRUURFFFFFFDDDDDDDDDBUFLLLLLLRLUBBBBBB"
+  },
+  {
+    "id": "OLL-48",
+    "title": "OLL 48",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "F (R U R' U')2 F'",
+    "initialFacelets": "BURUUFFBRFUBRRRRRRLUUFFFFFFDDDDDDDDDULULLLLLLURLBBBBBB"
+  },
+  {
+    "id": "OLL-49",
+    "title": "OLL 49",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R B') (R'2 F R2 B) (R'2 F' R)",
+    "initialFacelets": "RRFUUFRUBUUURRRRRRUBLFFFFFFDDDDDDDDDFLBLLLLLLLUUBBBBBB"
+  },
+  {
+    "id": "OLL-50",
+    "title": "OLL 50",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' U) (r2 U' r'2 U') (r2 U r')",
+    "initialFacelets": "FLLFUUBULBRFRRRRRRRBUFFFFFFDDDDDDDDDUUULLLLLLUURBBBBBB"
+  },
+  {
+    "id": "OLL-51",
+    "title": "OLL 51",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "f (R U R' U')2 f'",
+    "initialFacelets": "BLRUUUFBRFRBRRRRRRLUUFFFFFFDDDDDDDDDUFULLLLLLUULBBBBBB"
+  },
+  {
+    "id": "OLL-52",
+    "title": "OLL 52",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R' F' U' F U') (R U R' U R)",
+    "initialFacelets": "RUBLURRUFLULRRRRRRFFUFFFFFFDDDDDDDDDUUULLLLLLUBBBBBBBB"
+  },
+  {
+    "id": "OLL-53",
+    "title": "OLL 53",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r' U2) (R U R' U') (R U R' U r)",
+    "initialFacelets": "LLRUUBLURFUBRRRRRRUFUFFFFFFDDDDDDDDDBRFLLLLLLUUUBBBBBB"
+  },
+  {
+    "id": "OLL-54",
+    "title": "OLL 54",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U' U') (R' U' R U) (R' U' R U' r')",
+    "initialFacelets": "LURUUFLLRFUBRRRRRRUUUFFFFFFDDDDDDDDDBRFLLLLLLUBUBBBBBB"
+  },
+  {
+    "id": "OLL-55",
+    "title": "OLL 55",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U' U' R' U') (r' R2 U R' U') (r U' r')",
+    "initialFacelets": "LFRUUULBRFLBRRRRRRUUUFFFFFFDDDDDDDDDBRFLLLLLLUUUBBBBBB"
+  },
+  {
+    "id": "OLL-56",
+    "title": "OLL 56",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(r U r') (U R U' R')2 (r U' r')",
+    "initialFacelets": "BFBUUUFRFUBURRRRRRLURFFFFFFDDDDDDDDDULULLLLLLRULBBBBBB"
+  },
+  {
+    "id": "OLL-57",
+    "title": "OLL 57",
+    "stage": "OLL",
+    "group": "OLL 公式",
+    "formula": "(R U R' U') M' (U R U' r')",
+    "initialFacelets": "UFUUUUURURBRRRRRRRFUFFFFFFFDDDDDDDDDLLLLLLLLLBUBBBBBBB"
+  },
+  {
+    "id": "PLL-Ua",
+    "title": "Ua Perm",
+    "stage": "PLL",
+    "group": "仅棱块",
+    "formula": "M'2 U M U2 M' U M'2",
+    "initialFacelets": "UUUUUUUUURLRRRRRRRFRFFFFFFFDDDDDDDDDLFLLLLLLLBBBBBBBBB",
+    "ganNumber": 1,
+    "alternateFormulas": [
+      "(R U' R) (U R)2 (U' R' U' R'2)"
+    ]
+  },
+  {
+    "id": "PLL-Ub",
+    "title": "Ub Perm",
+    "stage": "PLL",
+    "group": "仅棱块",
+    "formula": "M'2 U' M U2 M' U' M'2",
+    "initialFacelets": "UUUUUUUUURFRRRRRRRFLFFFFFFFDDDDDDDDDLRLLLLLLLBBBBBBBBB",
+    "ganNumber": 2,
+    "alternateFormulas": [
+      "(R2 U) (R U) (R' U')2 (R' U R')"
+    ]
+  },
+  {
+    "id": "PLL-H",
+    "title": "H Perm",
+    "stage": "PLL",
+    "group": "仅棱块",
+    "formula": "M'2 U M'2 U2 M'2 U M'2",
+    "initialFacelets": "UUUUUUUUURLRRRRRRRFBFFFFFFFDDDDDDDDDLRLLLLLLLBFBBBBBBB",
+    "ganNumber": 3
+  },
+  {
+    "id": "PLL-Z",
+    "title": "Z Perm",
+    "stage": "PLL",
+    "group": "仅棱块",
+    "formula": "M' U (M'2 U)2 M' U2 M'2 U'",
+    "initialFacelets": "UUUUUUUUURBRRRRRRRFLFFFFFFFDDDDDDDDDLFLLLLLLLBRBBBBBBB",
+    "ganNumber": 4
+  },
+  {
+    "id": "PLL-Aa",
+    "title": "Aa Perm",
+    "stage": "PLL",
+    "group": "仅角块",
+    "formula": "x' R2 D2 (R' U' R) D2 (R' U R')",
+    "initialFacelets": "UUUUUUUUUFRFRRRRRRBFLFFFFFFDDDDDDDDDLLRLLLLLLRBBBBBBBB",
+    "ganNumber": 5
+  },
+  {
+    "id": "PLL-Ab",
+    "title": "Ab Perm",
+    "stage": "PLL",
+    "group": "仅角块",
+    "formula": "x' (R U' R) D2 (R' U R) D2 R'2",
+    "initialFacelets": "UUUUUUUUUBRLRRRRRRRFRFFFFFFDDDDDDDDDLLFLLLLLLFBBBBBBBB",
+    "ganNumber": 6
+  },
+  {
+    "id": "PLL-E",
+    "title": "E Perm",
+    "stage": "PLL",
+    "group": "仅角块",
+    "formula": "x' (R U' R' D) (R U R' D') (R U R' D) (R U' R' D')",
+    "initialFacelets": "UUUUUUUUUBRFRRRRRRLFRFFFFFFDDDDDDDDDFLBLLLLLLRBLBBBBBB",
+    "ganNumber": 7
+  },
+  {
+    "id": "PLL-T",
+    "title": "T Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R U R' U') (R' F) (R2 U' R' U') (R U R' F')",
+    "initialFacelets": "UUUUUUUUUBLFRRRRRRFFRFFFFFFDDDDDDDDDLRLLLLLLLRBBBBBBBB",
+    "ganNumber": 8
+  },
+  {
+    "id": "PLL-F",
+    "title": "F Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R' U' F') (R U R' U') (R' F) (R2 U' R' U') (R U R' U R)",
+    "initialFacelets": "UUUUUUUUUBRFRRRRRRFBRFFFFFFDDDDDDDDDLLLLLLLLLRFBBBBBBB",
+    "ganNumber": 9
+  },
+  {
+    "id": "PLL-V",
+    "title": "V Perm",
+    "stage": "PLL",
+    "group": "对角交换",
+    "formula": "(R' U R' d') (R' F' R2 U') (R' U R' F R F)",
+    "initialFacelets": "UUUUUUUUULBRRRRRRRFFBFFFFFFDDDDDDDDDRLLLLLLLLBRFBBBBBB",
+    "ganNumber": 10
+  },
+  {
+    "id": "PLL-Y",
+    "title": "Y Perm",
+    "stage": "PLL",
+    "group": "对角交换",
+    "formula": "F (R U' R' U') (R U R' F') (R U R' U') (R' F R F')",
+    "initialFacelets": "UUUUUUUUULRRRRRRRRFFBFFFFFFDDDDDDDDDRBLLLLLLLBLFBBBBBB",
+    "ganNumber": 11
+  },
+  {
+    "id": "PLL-Ja",
+    "title": "Ja Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "z (U' R D') (R2 U R' U') (R2 U) (D R')",
+    "initialFacelets": "UUUUUUUUUFFRRRRRRRRRLFFFFFFDDDDDDDDDLLFLLLLLLBBBBBBBBB",
+    "ganNumber": 12
+  },
+  {
+    "id": "PLL-Jb",
+    "title": "Jb Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R U R' F') (R U R' U') (R' F) (R2 U' R' U')",
+    "initialFacelets": "UUUUUUUUUBFFRRRRRRFRRFFFFFFDDDDDDDDDLLLLLLLLLRBBBBBBBB",
+    "ganNumber": 13
+  },
+  {
+    "id": "PLL-Rb",
+    "title": "Rb Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R' U2) (R U' U') (R' F R U R' U') (R' F' R2 U')",
+    "initialFacelets": "UUUUUUUUURFBRRRRRRFRFFFFFFFDDDDDDDDDBLLLLLLLLLBRBBBBBB",
+    "ganNumber": 14
+  },
+  {
+    "id": "PLL-Ra",
+    "title": "Ra Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R U' R' U') (R U R D) (R' U' R D') (R' U2 R' U')",
+    "initialFacelets": "UUUUUUUUUBRFRRRRRRFFRFFFFFFDDDDDDDDDLBLLLLLLLRLBBBBBBB",
+    "ganNumber": 15
+  },
+  {
+    "id": "PLL-Gc",
+    "title": "Gc Perm",
+    "stage": "PLL",
+    "group": "G 系列",
+    "formula": "(R2' u' R U' R) (U R' u) (R2 f R' f')",
+    "initialFacelets": "UUUUUUUUULFRRRRRRRRLBFFFFFFDDDDDDDDDFRFLLLLLLBBLBBBBBB",
+    "ganNumber": 16
+  },
+  {
+    "id": "PLL-Gd",
+    "title": "Gd Perm",
+    "stage": "PLL",
+    "group": "G 系列",
+    "formula": "(R U R') y' (R2 u' R U') (R' U R' u R2)",
+    "initialFacelets": "UUUUUUUUURRLRRRRRRLBFFFFFFFDDDDDDDDDBFBLLLLLLFLRBBBBBB",
+    "ganNumber": 17
+  },
+  {
+    "id": "PLL-Ga",
+    "title": "Ga Perm",
+    "stage": "PLL",
+    "group": "G 系列",
+    "formula": "(R2 u R') (U R' U' R u') (R'2 F' U F)",
+    "initialFacelets": "UUUUUUUUURBLRRRRRRLFFFFFFFFDDDDDDDDDBRBLLLLLLFLRBBBBBB",
+    "ganNumber": 18
+  },
+  {
+    "id": "PLL-Gb",
+    "title": "Gb Perm",
+    "stage": "PLL",
+    "group": "G 系列",
+    "formula": "(R' d' F) (R2 u) (R' U) (R U' R u' R'2)",
+    "initialFacelets": "UUUUUUUUULRRRRRRRRRLBFFFFFFDDDDDDDDDFBFLLLLLLBFLBBBBBB",
+    "ganNumber": 19
+  },
+  {
+    "id": "PLL-Nb",
+    "title": "Nb Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R' U R U') (R' F' U') (F R U R' F) (R' F' R U' R)",
+    "initialFacelets": "UUUUUUUUULLRRRRRRRFFBFFFFFFDDDDDDDDDRRLLLLLLLBBFBBBBBB",
+    "ganNumber": 20
+  },
+  {
+    "id": "PLL-Na",
+    "title": "Na Perm",
+    "stage": "PLL",
+    "group": "相邻交换",
+    "formula": "(R U R' U) (R U R' F') (R U R' U') (R' F) (R2 U' R' U2) (R U' R')",
+    "initialFacelets": "UUUUUUUUURLLRRRRRRBFFFFFFFFDDDDDDDDDLRRLLLLLLFBBBBBBBB",
+    "ganNumber": 21
+  }
+]

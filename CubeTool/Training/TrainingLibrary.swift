@@ -23,42 +23,27 @@ struct TrainingCase: Codable, Identifiable {
     let id: String
     let title: String
     let stage: TrainingStage
-    let group: String
+    var group: String
     let formula: String
     var nickname: String? = nil
     var initialFacelets: String? = nil
 
-    var displayTitle: String { nickname.map { title + " · " + $0 } ?? title }
+    var ganNumber: Int? = nil
+    var alternateFormulas: [String]? = nil
+
+    var displayTitle: String {
+        let name = nickname.map { title + " · " + $0 } ?? title
+        return ganNumber.map { name + String(format:" · GAN %02d", $0) } ?? name
+    }
 }
 
 enum TrainingLibrary {
-    /// 不改动原来的 F2L 分组和公式字典。首条复原公式作为默认练习，
-    /// 不把同一条旧路径中的其他转移误当作标准案例。
+    /// GAN 表中的 PLL 编号与原应用不同。资源同时保存 GAN 序号与原 ID，
+    /// 因此用户的已熟记标记和自定义状态仍按同一案例读取。
     static func load(directory: URL) throws -> [TrainingCase] {
-        let decoder = JSONDecoder()
-        func data(_ name: String) throws -> Data {
-            try Data(contentsOf: directory.appendingPathComponent(name).appendingPathExtension("json"))
-        }
-        let sections = try decoder.decode([String:[F2LSection]].self, from: data("StateList"))
-        let transitions = try decoder.decode(CubeTransition.self, from: data("F2L-transition"))
-        let f2l = try (sections["F2L"] ?? []).flatMap { section in
-            try section.state.map { number in
-                let index = String(format: "%02d", number)
-                guard let solve = transitions.transition[index]?.first(where: { $0.reach == 0 }) else {
-                    throw LibraryError.missingFormula("F2L " + index)
-                }
-                return TrainingCase(id: "F2L-" + index, title: "F2L " + index,
-                                    stage: .f2l, group: section.title,
-                                    formula: transitions.completeFormula(solve),
-                                    // 33 的宽下层转动会换四个侧中心；直接倒推整颗复原体会
-                                    // 得到另一套持方。用项目保存的原始 33（确切的 54 格）。
-                                    initialFacelets: number == 33
-                                        ? "RULUULFURDUUFRRFRRURFFFRFFUDDLDDDDDDUBRLLLLLLBFBBBBBBB"
-                                        : nil)
-            }
-        }
-        let last = try decoder.decode([TrainingCase].self, from: data("LastLayerTraining"))
-        let cases = f2l + last.map(ollPresentation)
+        let file = directory.appendingPathComponent("GANTraining.json")
+        let rows = try JSONDecoder().decode([TrainingCase].self, from: Data(contentsOf:file))
+        let cases = rows.map(ollPresentation)
         guard Set(cases.map(\.id)).count == cases.count,
               cases.filter({ $0.stage == .f2l }).count == 41,
               cases.filter({ $0.stage == .oll }).count == 57,
@@ -79,18 +64,15 @@ enum TrainingLibrary {
         ]
         let names = [26:"反小鱼（Anti-Sune）",27:"小鱼（Sune）",28:"Stealth"]
         let group = groups.first { $0.1.contains(number) }?.0 ?? entry.group
-        return TrainingCase(id:entry.id, title:entry.title, stage:entry.stage,
-                            group:group, formula:entry.formula, nickname:names[number])
+        var presented = entry
+        presented.group = group
+        presented.nickname = names[number]
+        return presented
     }
-    private struct F2LSection: Decodable { let title: String; let state: [Int] }
+
     private enum LibraryError: LocalizedError {
-        case missingFormula(String), incomplete
-        var errorDescription: String? {
-            switch self {
-            case .missingFormula(let id): "缺少 \(id) 的复原公式"
-            case .incomplete: "公式库数量异常或有重复编号"
-            }
-        }
+        case incomplete
+        var errorDescription: String? { "公式库数量异常或有重复编号" }
     }
 }
 
@@ -104,7 +86,9 @@ struct TrainingSession {
     var reachesGoal: Bool { boards.last?.completes(entry.stage) == true }
 
     init(entry: TrainingCase, formula: String? = nil, initial custom: TrainingCube? = nil) throws {
-        let standard = TrainingNotation.fixedGrip(try TrainingNotation.parse(entry.formula))
+        // 默认训练保留 GAN 表中的 x/y/z，用户在纸上和 App 里看到同一套动作。
+        // 表里的起点已对齐到黄顶白底，不要直接拿固定朝向的复原体倒推换握公式。
+        let standard = try TrainingNotation.parse(entry.formula)
         let reference = try entry.initialFacelets.map(TrainingFacelets.decode)
         let initial = custom ?? reference ?? TrainingCube.solved.applying(standard.reversed().map(\.inverse))
         let steps = try formula.map { try TrainingNotation.parse($0) } ?? standard
